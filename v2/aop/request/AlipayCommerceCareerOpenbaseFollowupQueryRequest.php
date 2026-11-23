@@ -3,12 +3,12 @@
  * ALIPAY API: alipay.commerce.career.openbase.followup.query request
  *
  * @author auto create
- * @since 1.0, 2026-10-09 10:17:57
+ * @since 1.0, 2026-10-21 13:57:58
  */
 class AlipayCommerceCareerOpenbaseFollowupQueryRequest
 {
 	/** 
-	 * 查询AI跟进任务
+	 * 商家通过任务单号查询 AI 跟进任务的当前状态、执行结果及计费分钟等信息，用于跟踪任务进度或补查通知结果。
 	 **/
 	private $bizContent;
 

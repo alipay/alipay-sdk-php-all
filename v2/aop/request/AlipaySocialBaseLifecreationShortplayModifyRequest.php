@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.social.base.lifecreation.shortplay.modify request
  *
  * @author auto create
- * @since 1.0, 2026-09-21 16:33:13
+ * @since 1.0, 2026-11-12 16:53:01
  */
 class AlipaySocialBaseLifecreationShortplayModifyRequest
 {

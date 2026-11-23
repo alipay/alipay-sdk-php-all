@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.sp.mcp.create request
  *
  * @author auto create
- * @since 1.0, 2026-09-18 22:32:55
+ * @since 1.0, 2026-11-20 13:42:55
  */
 class AlipayOpenSpMcpCreateRequest
 {

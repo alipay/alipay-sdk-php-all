@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.boss.fnc.arsummarybill.summarybill.batchquery request
  *
  * @author auto create
- * @since 1.0, 2024-03-01 16:26:57
+ * @since 1.0, 2026-11-06 17:23:00
  */
 class AlipayBossFncArsummarybillSummarybillBatchqueryRequest
 {

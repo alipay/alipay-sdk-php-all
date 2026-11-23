@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.fulfillment.list.query request
  *
  * @author auto create
- * @since 1.0, 2026-09-15 13:47:55
+ * @since 1.0, 2026-11-18 17:32:57
  */
 class AlipayCommerceMedicalFulfillmentListQueryRequest
 {

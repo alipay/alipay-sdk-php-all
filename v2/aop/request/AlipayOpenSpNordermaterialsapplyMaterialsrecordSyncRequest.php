@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.sync request
  *
  * @author auto create
- * @since 1.0, 2026-07-09 14:02:55
+ * @since 1.0, 2026-11-11 17:26:05
  */
 class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncRequest
 {

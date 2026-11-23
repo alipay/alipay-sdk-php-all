@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.logistics.link.get request
  *
  * @author auto create
- * @since 1.0, 2025-10-22 10:47:40
+ * @since 1.0, 2026-11-12 11:37:58
  */
 class AlipayCommerceLogisticsLinkGetRequest
 {

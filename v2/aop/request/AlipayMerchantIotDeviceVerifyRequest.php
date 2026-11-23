@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.merchant.iot.device.verify request
  *
  * @author auto create
- * @since 1.0, 2025-08-13 15:42:40
+ * @since 1.0, 2026-11-10 15:29:26
  */
 class AlipayMerchantIotDeviceVerifyRequest
 {

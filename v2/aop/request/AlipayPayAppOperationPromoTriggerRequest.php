@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.pay.app.operation.promo.trigger request
  *
  * @author auto create
- * @since 1.0, 2026-09-17 18:47:57
+ * @since 1.0, 2026-10-28 11:07:59
  */
 class AlipayPayAppOperationPromoTriggerRequest
 {

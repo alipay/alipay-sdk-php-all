@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.lifeservice.booking.query request
  *
  * @author auto create
- * @since 1.0, 2026-09-08 10:42:54
+ * @since 1.0, 2026-11-17 09:52:59
  */
 class AlipayCommerceLifeserviceBookingQueryRequest
 {

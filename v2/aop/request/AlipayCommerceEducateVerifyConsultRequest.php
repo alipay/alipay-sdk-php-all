@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.educate.verify.consult request
  *
  * @author auto create
- * @since 1.0, 2026-04-29 13:37:44
+ * @since 1.0, 2026-11-05 19:22:58
  */
 class AlipayCommerceEducateVerifyConsultRequest
 {

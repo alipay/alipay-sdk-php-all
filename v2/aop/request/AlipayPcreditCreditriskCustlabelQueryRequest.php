@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.pcredit.creditrisk.custlabel.query request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 19:33:08
+ * @since 1.0, 2026-11-01 00:07:58
  */
 class AlipayPcreditCreditriskCustlabelQueryRequest
 {

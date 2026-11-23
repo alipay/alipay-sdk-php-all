@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.recycle.marketing.order.query request
  *
  * @author auto create
- * @since 1.0, 2026-09-04 10:32:51
+ * @since 1.0, 2026-10-21 13:02:57
  */
 class AlipayCommerceRecycleMarketingOrderQueryRequest
 {

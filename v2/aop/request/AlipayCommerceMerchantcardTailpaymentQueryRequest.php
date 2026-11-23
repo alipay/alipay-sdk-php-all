@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.merchantcard.tailpayment.query request
  *
  * @author auto create
- * @since 1.0, 2026-06-05 17:32:56
+ * @since 1.0, 2026-11-12 19:13:00
  */
 class AlipayCommerceMerchantcardTailpaymentQueryRequest
 {

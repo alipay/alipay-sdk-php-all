@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.marketing.iot.merchantplan.createormodify request
  *
  * @author auto create
- * @since 1.0, 2023-08-24 22:47:33
+ * @since 1.0, 2026-11-10 15:32:59
  */
 class AlipayMarketingIotMerchantplanCreateormodifyRequest
 {

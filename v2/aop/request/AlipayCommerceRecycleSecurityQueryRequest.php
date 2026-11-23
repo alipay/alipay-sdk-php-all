@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.recycle.security.query request
  *
  * @author auto create
- * @since 1.0, 2025-01-14 14:30:28
+ * @since 1.0, 2026-10-13 10:36:04
  */
 class AlipayCommerceRecycleSecurityQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.community.relationship.modify request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 17:31:51
+ * @since 1.0, 2026-11-12 21:43:01
  */
 class AlipayEbppCommunityRelationshipModifyRequest
 {

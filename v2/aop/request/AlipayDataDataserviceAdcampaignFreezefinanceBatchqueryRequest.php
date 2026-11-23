@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.data.dataservice.adcampaign.freezefinance.batchquery request
  *
  * @author auto create
- * @since 1.0, 2025-07-14 18:02:35
+ * @since 1.0, 2026-10-20 19:41:33
  */
 class AlipayDataDataserviceAdcampaignFreezefinanceBatchqueryRequest
 {

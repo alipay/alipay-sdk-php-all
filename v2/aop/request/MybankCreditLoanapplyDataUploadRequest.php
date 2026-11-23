@@ -3,7 +3,7 @@
  * ALIPAY API: mybank.credit.loanapply.data.upload request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 16:38:00
+ * @since 1.0, 2026-10-13 11:32:56
  */
 class MybankCreditLoanapplyDataUploadRequest
 {

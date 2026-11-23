@@ -3,12 +3,12 @@
  * ALIPAY API: anttech.oceanbase.obglobal.sfcloudfeereduction.create request
  *
  * @author auto create
- * @since 1.0, 2026-08-17 21:07:49
+ * @since 1.0, 2026-11-10 17:53:00
  */
 class AnttechOceanbaseObglobalSfcloudfeereductionCreateRequest
 {
 	/** 
-	 * saleforce券申请提交
+	 * 提交Salesforce云服务费用减免券申请并发起审批；可指定实例抵扣范围，相同sales_force_id按既有规则幂等处理。
 	 **/
 	private $bizContent;
 

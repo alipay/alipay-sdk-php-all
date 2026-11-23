@@ -3,7 +3,7 @@
  * ALIPAY API: ant.merchant.expand.shop.info.batchquery request
  *
  * @author auto create
- * @since 1.0, 2026-03-18 16:47:44
+ * @since 1.0, 2026-10-10 16:03:19
  */
 class AntMerchantExpandShopInfoBatchqueryRequest
 {

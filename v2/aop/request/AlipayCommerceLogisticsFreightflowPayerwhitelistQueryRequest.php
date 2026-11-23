@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.logistics.freightflow.payerwhitelist.query request
  *
  * @author auto create
- * @since 1.0, 2026-01-06 11:42:42
+ * @since 1.0, 2026-10-29 10:20:11
  */
 class AlipayCommerceLogisticsFreightflowPayerwhitelistQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.transport.ebike.chargestation.sync request
  *
  * @author auto create
- * @since 1.0, 2026-07-23 10:27:53
+ * @since 1.0, 2026-10-30 14:21:24
  */
 class AlipayCommerceTransportEbikeChargestationSyncRequest
 {

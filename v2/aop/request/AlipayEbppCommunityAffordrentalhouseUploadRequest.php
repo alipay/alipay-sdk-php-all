@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.community.affordrentalhouse.upload request
  *
  * @author auto create
- * @since 1.0, 2024-11-04 19:57:20
+ * @since 1.0, 2026-11-19 16:24:43
  */
 class AlipayEbppCommunityAffordrentalhouseUploadRequest
 {

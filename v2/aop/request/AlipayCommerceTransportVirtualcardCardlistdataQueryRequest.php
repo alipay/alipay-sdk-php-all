@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.transport.virtualcard.cardlistdata.query request
  *
  * @author auto create
- * @since 1.0, 2025-08-04 17:02:35
+ * @since 1.0, 2026-10-29 18:13:54
  */
 class AlipayCommerceTransportVirtualcardCardlistdataQueryRequest
 {

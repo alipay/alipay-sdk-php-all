@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.offline.provider.broadcast.query request
  *
  * @author auto create
- * @since 1.0, 2026-08-27 15:20:16
+ * @since 1.0, 2026-11-18 16:01:21
  */
 class AlipayOfflineProviderBroadcastQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.sp.inteop.settle.create request
  *
  * @author auto create
- * @since 1.0, 2026-05-28 15:07:48
+ * @since 1.0, 2026-11-11 15:18:02
  */
 class AlipayOpenSpInteopSettleCreateRequest
 {

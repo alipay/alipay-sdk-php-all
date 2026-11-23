@@ -3,7 +3,7 @@
  * ALIPAY API: antfortune.stock.stockinstops.backflow.upload request
  *
  * @author auto create
- * @since 1.0, 2024-08-16 11:17:07
+ * @since 1.0, 2026-11-20 15:02:57
  */
 class AntfortuneStockStockinstopsBackflowUploadRequest
 {

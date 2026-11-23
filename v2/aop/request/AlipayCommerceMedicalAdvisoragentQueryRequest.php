@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.advisoragent.query request
  *
  * @author auto create
- * @since 1.0, 2026-09-14 17:22:35
+ * @since 1.0, 2026-10-19 20:42:54
  */
 class AlipayCommerceMedicalAdvisoragentQueryRequest
 {

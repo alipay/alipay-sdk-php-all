@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.eco.cityservice.ext.ordercomplete.query request
  *
  * @author auto create
- * @since 1.0, 2026-05-06 10:22:45
+ * @since 1.0, 2026-11-16 21:08:01
  */
 class AlipayEcoCityserviceExtOrdercompleteQueryRequest
 {

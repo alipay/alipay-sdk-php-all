@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.data.dataservice.adentitylibrary.tmallgoods.create request
  *
  * @author auto create
- * @since 1.0, 2026-09-25 11:02:51
+ * @since 1.0, 2026-10-29 09:22:59
  */
 class AlipayDataDataserviceAdentitylibraryTmallgoodsCreateRequest
 {

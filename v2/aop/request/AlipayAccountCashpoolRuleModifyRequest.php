@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.account.cashpool.rule.modify request
  *
  * @author auto create
- * @since 1.0, 2023-08-21 01:46:46
+ * @since 1.0, 2026-10-20 13:52:58
  */
 class AlipayAccountCashpoolRuleModifyRequest
 {

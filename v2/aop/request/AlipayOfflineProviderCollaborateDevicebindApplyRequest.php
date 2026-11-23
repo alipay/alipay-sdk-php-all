@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.offline.provider.collaborate.devicebind.apply request
  *
  * @author auto create
- * @since 1.0, 2026-07-27 14:00:37
+ * @since 1.0, 2026-11-04 10:37:59
  */
 class AlipayOfflineProviderCollaborateDevicebindApplyRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.ec.recyclinginvoice.companyclerk.create request
  *
  * @author auto create
- * @since 1.0, 2026-04-27 18:00:26
+ * @since 1.0, 2026-11-03 18:37:57
  */
 class AlipayCommerceEcRecyclinginvoiceCompanyclerkCreateRequest
 {

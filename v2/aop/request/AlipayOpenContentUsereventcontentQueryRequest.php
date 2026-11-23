@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.content.usereventcontent.query request
  *
  * @author auto create
- * @since 1.0, 2026-07-06 17:31:59
+ * @since 1.0, 2026-11-05 11:54:39
  */
 class AlipayOpenContentUsereventcontentQueryRequest
 {

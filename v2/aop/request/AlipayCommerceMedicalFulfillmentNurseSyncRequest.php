@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.fulfillment.nurse.sync request
  *
  * @author auto create
- * @since 1.0, 2026-07-17 16:42:49
+ * @since 1.0, 2026-11-18 18:02:57
  */
 class AlipayCommerceMedicalFulfillmentNurseSyncRequest
 {

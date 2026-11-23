@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.sp.nordertag.qrcodeurl.query request
  *
  * @author auto create
- * @since 1.0, 2026-03-13 23:32:44
+ * @since 1.0, 2026-10-29 17:02:58
  */
 class AlipayOpenSpNordertagQrcodeurlQueryRequest
 {

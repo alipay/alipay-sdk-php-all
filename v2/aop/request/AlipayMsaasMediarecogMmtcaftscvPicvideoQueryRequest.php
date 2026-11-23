@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.msaas.mediarecog.mmtcaftscv.picvideo.query request
  *
  * @author auto create
- * @since 1.0, 2025-11-18 14:14:51
+ * @since 1.0, 2026-10-22 19:17:58
  */
 class AlipayMsaasMediarecogMmtcaftscvPicvideoQueryRequest
 {

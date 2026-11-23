@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.marketing.iot.booth.query request
  *
  * @author auto create
- * @since 1.0, 2021-07-09 11:02:37
+ * @since 1.0, 2026-11-10 15:28:05
  */
 class AlipayMarketingIotBoothQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.aipay.nowpay.charge.initialize request
  *
  * @author auto create
- * @since 1.0, 2026-09-02 00:47:51
+ * @since 1.0, 2026-11-12 20:52:37
  */
 class AlipayAipayNowpayChargeInitializeRequest
 {

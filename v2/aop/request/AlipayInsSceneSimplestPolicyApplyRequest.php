@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ins.scene.simplest.policy.apply request
  *
  * @author auto create
- * @since 1.0, 2026-07-17 10:57:54
+ * @since 1.0, 2026-11-06 20:02:59
  */
 class AlipayInsSceneSimplestPolicyApplyRequest
 {

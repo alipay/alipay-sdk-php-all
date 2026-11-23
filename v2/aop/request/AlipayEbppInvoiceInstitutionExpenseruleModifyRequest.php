@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.invoice.institution.expenserule.modify request
  *
  * @author auto create
- * @since 1.0, 2026-09-08 19:17:53
+ * @since 1.0, 2026-10-30 10:08:00
  */
 class AlipayEbppInvoiceInstitutionExpenseruleModifyRequest
 {

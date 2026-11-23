@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.digitalmgmt.hrcominsu.order.sync request
  *
  * @author auto create
- * @since 1.0, 2026-07-09 17:57:52
+ * @since 1.0, 2026-11-23 10:58:02
  */
 class AlipayDigitalmgmtHrcominsuOrderSyncRequest
 {

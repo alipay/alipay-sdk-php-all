@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.logistics.freightflow.fundtraderesult.query request
  *
  * @author auto create
- * @since 1.0, 2025-11-13 11:22:41
+ * @since 1.0, 2026-10-29 10:20:10
  */
 class AlipayCommerceLogisticsFreightflowFundtraderesultQueryRequest
 {

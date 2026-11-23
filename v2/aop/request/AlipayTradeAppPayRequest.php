@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.trade.app.pay request
  *
  * @author auto create
- * @since 1.0, 2026-08-19 17:17:50
+ * @since 1.0, 2026-11-16 20:13:02
  */
 class AlipayTradeAppPayRequest
 {

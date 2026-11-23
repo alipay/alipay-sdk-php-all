@@ -3,7 +3,7 @@
  * ALIPAY API: datadigital.anttech.energy.prediction.query request
  *
  * @author auto create
- * @since 1.0, 2026-08-14 16:52:50
+ * @since 1.0, 2026-11-23 10:28:03
  */
 class DatadigitalAnttechEnergyPredictionQueryRequest
 {

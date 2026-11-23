@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.community.thirdpartycommunity.create request
  *
  * @author auto create
- * @since 1.0, 2026-08-19 10:47:47
+ * @since 1.0, 2026-11-02 14:03:01
  */
 class AlipayEbppCommunityThirdpartycommunityCreateRequest
 {

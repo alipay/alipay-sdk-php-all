@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.trade.saas.fund.confirm request
  *
  * @author auto create
- * @since 1.0, 2026-09-20 10:42:52
+ * @since 1.0, 2026-11-10 21:28:00
  */
 class AlipayTradeSaasFundConfirmRequest
 {

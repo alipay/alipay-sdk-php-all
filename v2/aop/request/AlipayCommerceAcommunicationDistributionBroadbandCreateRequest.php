@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.acommunication.distribution.broadband.create request
  *
  * @author auto create
- * @since 1.0, 2026-08-26 13:57:51
+ * @since 1.0, 2026-10-23 13:52:56
  */
 class AlipayCommerceAcommunicationDistributionBroadbandCreateRequest
 {

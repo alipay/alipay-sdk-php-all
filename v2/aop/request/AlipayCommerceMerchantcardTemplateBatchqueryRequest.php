@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.merchantcard.template.batchquery request
  *
  * @author auto create
- * @since 1.0, 2026-10-10 11:47:59
+ * @since 1.0, 2026-11-12 15:14:59
  */
 class AlipayCommerceMerchantcardTemplateBatchqueryRequest
 {

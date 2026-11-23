@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.insurance.tpaclaimstatus.notify request
  *
  * @author auto create
- * @since 1.0, 2026-05-26 18:22:48
+ * @since 1.0, 2026-10-21 21:42:55
  */
 class AlipayCommerceMedicalInsuranceTpaclaimstatusNotifyRequest
 {

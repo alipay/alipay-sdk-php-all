@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.ebpp.transfer.transferbillkey.query request
  *
  * @author auto create
- * @since 1.0, 2026-10-08 14:27:56
+ * @since 1.0, 2026-11-12 10:48:02
  */
 class AlipayEbppEbppTransferTransferbillkeyQueryRequest
 {

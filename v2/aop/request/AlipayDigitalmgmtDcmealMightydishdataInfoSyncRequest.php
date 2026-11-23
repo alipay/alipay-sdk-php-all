@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.digitalmgmt.dcmeal.mightydishdata.info.sync request
  *
  * @author auto create
- * @since 1.0, 2026-04-09 09:17:44
+ * @since 1.0, 2026-11-11 15:23:11
  */
 class AlipayDigitalmgmtDcmealMightydishdataInfoSyncRequest
 {

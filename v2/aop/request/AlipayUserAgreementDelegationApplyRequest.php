@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.user.agreement.delegation.apply request
  *
  * @author auto create
- * @since 1.0, 2026-09-03 14:22:56
+ * @since 1.0, 2026-11-17 20:13:00
  */
 class AlipayUserAgreementDelegationApplyRequest
 {

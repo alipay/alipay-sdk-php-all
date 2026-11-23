@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.inquiry.service.sync request
  *
  * @author auto create
- * @since 1.0, 2026-09-20 19:47:52
+ * @since 1.0, 2026-11-20 13:38:00
  */
 class AlipayCommerceMedicalInquiryServiceSyncRequest
 {

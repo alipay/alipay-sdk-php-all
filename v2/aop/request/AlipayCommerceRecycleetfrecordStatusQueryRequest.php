@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.recycleetfrecord.status.query request
  *
  * @author auto create
- * @since 1.0, 2025-01-14 14:30:19
+ * @since 1.0, 2026-10-13 10:36:21
  */
 class AlipayCommerceRecycleetfrecordStatusQueryRequest
 {

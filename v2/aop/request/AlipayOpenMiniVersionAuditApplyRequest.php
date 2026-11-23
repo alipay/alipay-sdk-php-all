@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.mini.version.audit.apply request
  *
  * @author auto create
- * @since 1.0, 2026-08-03 10:27:48
+ * @since 1.0, 2026-11-16 20:33:01
  */
 class AlipayOpenMiniVersionAuditApplyRequest
 {

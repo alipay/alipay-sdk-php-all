@@ -3,7 +3,7 @@
  * ALIPAY API: antfortune.yeb.info.advertising.query request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 19:33:14
+ * @since 1.0, 2026-11-04 10:33:04
  */
 class AntfortuneYebInfoAdvertisingQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.transport.charger.idlefee.notify request
  *
  * @author auto create
- * @since 1.0, 2026-08-20 11:47:55
+ * @since 1.0, 2026-11-09 17:43:02
  */
 class AlipayCommerceTransportChargerIdlefeeNotifyRequest
 {

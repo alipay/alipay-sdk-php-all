@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.insurance.advancepay.sync request
  *
  * @author auto create
- * @since 1.0, 2026-08-21 13:42:51
+ * @since 1.0, 2026-11-09 20:27:56
  */
 class AlipayCommerceMedicalInsuranceAdvancepaySyncRequest
 {

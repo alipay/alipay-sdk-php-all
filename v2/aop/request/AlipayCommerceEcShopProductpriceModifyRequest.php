@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.ec.shop.productprice.modify request
  *
  * @author auto create
- * @since 1.0, 2026-09-17 14:22:56
+ * @since 1.0, 2026-11-12 15:52:56
  */
 class AlipayCommerceEcShopProductpriceModifyRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.ebbenefit.member.get request
  *
  * @author auto create
- * @since 1.0, 2025-01-08 15:32:22
+ * @since 1.0, 2026-11-11 15:07:54
  */
 class AlipayCommerceMedicalEbbenefitMemberGetRequest
 {

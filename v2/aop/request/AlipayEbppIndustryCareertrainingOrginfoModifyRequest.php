@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ebpp.industry.careertraining.orginfo.modify request
  *
  * @author auto create
- * @since 1.0, 2025-08-26 13:52:36
+ * @since 1.0, 2026-11-19 16:28:13
  */
 class AlipayEbppIndustryCareertrainingOrginfoModifyRequest
 {

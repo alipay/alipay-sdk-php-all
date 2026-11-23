@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.ec.invoice.consume.apply request
  *
  * @author auto create
- * @since 1.0, 2026-06-09 14:47:57
+ * @since 1.0, 2026-11-03 15:12:59
  */
 class AlipayCommerceEcInvoiceConsumeApplyRequest
 {

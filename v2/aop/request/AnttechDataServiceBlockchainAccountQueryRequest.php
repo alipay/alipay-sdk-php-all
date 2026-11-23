@@ -3,7 +3,7 @@
  * ALIPAY API: anttech.data.service.blockchain.account.query request
  *
  * @author auto create
- * @since 1.0, 2023-08-20 17:16:16
+ * @since 1.0, 2026-11-01 00:07:59
  */
 class AnttechDataServiceBlockchainAccountQueryRequest
 {

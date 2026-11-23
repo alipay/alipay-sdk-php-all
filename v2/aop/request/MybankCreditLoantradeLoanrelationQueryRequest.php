@@ -3,7 +3,7 @@
  * ALIPAY API: mybank.credit.loantrade.loanrelation.query request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 15:51:36
+ * @since 1.0, 2026-10-13 11:32:57
  */
 class MybankCreditLoantradeLoanrelationQueryRequest
 {

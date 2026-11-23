@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.marketing.activity.query request
  *
  * @author auto create
- * @since 1.0, 2026-07-07 14:58:32
+ * @since 1.0, 2026-10-27 15:42:56
  */
 class AlipayMarketingActivityQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: anttech.oceanbase.obglobal.sfleads.modify request
  *
  * @author auto create
- * @since 1.0, 2026-09-22 17:07:56
+ * @since 1.0, 2026-11-23 10:58:03
  */
 class AnttechOceanbaseObglobalSfleadsModifyRequest
 {

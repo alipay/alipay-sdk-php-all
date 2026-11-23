@@ -3,7 +3,7 @@
  * ALIPAY API: xinghe.lendassist.carfin.finagreement.notify request
  *
  * @author auto create
- * @since 1.0, 2025-09-19 18:32:40
+ * @since 1.0, 2026-10-30 16:12:57
  */
 class XingheLendassistCarfinFinagreementNotifyRequest
 {

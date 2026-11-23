@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.transport.parking.paymentinfo.sync request
  *
  * @author auto create
- * @since 1.0, 2026-08-18 23:52:50
+ * @since 1.0, 2026-11-16 11:57:58
  */
 class AlipayCommerceTransportParkingPaymentinfoSyncRequest
 {

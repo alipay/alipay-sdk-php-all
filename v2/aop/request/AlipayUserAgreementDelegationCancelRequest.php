@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.user.agreement.delegation.cancel request
  *
  * @author auto create
- * @since 1.0, 2026-10-08 16:07:54
+ * @since 1.0, 2026-11-02 16:12:59
  */
 class AlipayUserAgreementDelegationCancelRequest
 {

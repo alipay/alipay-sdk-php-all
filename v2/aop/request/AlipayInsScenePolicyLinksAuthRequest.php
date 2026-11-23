@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ins.scene.policy.links.auth request
  *
  * @author auto create
- * @since 1.0, 2024-03-20 11:17:49
+ * @since 1.0, 2026-11-18 16:53:01
  */
 class AlipayInsScenePolicyLinksAuthRequest
 {

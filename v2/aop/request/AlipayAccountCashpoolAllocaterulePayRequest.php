@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.account.cashpool.allocaterule.pay request
  *
  * @author auto create
- * @since 1.0, 2023-05-30 20:13:28
+ * @since 1.0, 2026-10-20 13:52:58
  */
 class AlipayAccountCashpoolAllocaterulePayRequest
 {

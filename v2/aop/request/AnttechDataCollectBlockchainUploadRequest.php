@@ -3,7 +3,7 @@
  * ALIPAY API: anttech.data.collect.blockchain.upload request
  *
  * @author auto create
- * @since 1.0, 2019-12-09 17:03:34
+ * @since 1.0, 2026-11-01 00:04:48
  */
 class AnttechDataCollectBlockchainUploadRequest
 {

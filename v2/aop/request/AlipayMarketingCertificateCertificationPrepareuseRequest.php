@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.marketing.certificate.certification.prepareuse request
  *
  * @author auto create
- * @since 1.0, 2026-08-28 15:48:09
+ * @since 1.0, 2026-11-03 14:28:02
  */
 class AlipayMarketingCertificateCertificationPrepareuseRequest
 {

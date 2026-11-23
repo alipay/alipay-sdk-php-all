@@ -3,7 +3,7 @@
  * ALIPAY API: mybank.credit.loanapply.tax.open.send request
  *
  * @author auto create
- * @since 1.0, 2023-08-10 10:22:44
+ * @since 1.0, 2026-10-13 11:32:57
  */
 class MybankCreditLoanapplyTaxOpenSendRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: datadigital.anttech.weather.shortterm.query request
  *
  * @author auto create
- * @since 1.0, 2026-07-08 11:22:55
+ * @since 1.0, 2026-10-31 20:17:58
  */
 class DatadigitalAnttechWeatherShorttermQueryRequest
 {

@@ -3,12 +3,12 @@
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.project.query request
  *
  * @author auto create
- * @since 1.0, 2025-10-23 20:47:40
+ * @since 1.0, 2026-11-11 09:48:01
  */
 class AlipayEbppIndustryOfflinelaborProjectQueryRequest
 {
 	/** 
-	 * 项目和岗位查询
+	 * 身份核验项目查询
 	 **/
 	private $bizContent;
 

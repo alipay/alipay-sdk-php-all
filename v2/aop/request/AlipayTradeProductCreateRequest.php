@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.trade.product.create request
  *
  * @author auto create
- * @since 1.0, 2026-06-08 19:47:57
+ * @since 1.0, 2026-11-20 12:01:04
  */
 class AlipayTradeProductCreateRequest
 {

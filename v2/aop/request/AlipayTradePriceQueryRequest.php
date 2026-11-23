@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.trade.price.query request
  *
  * @author auto create
- * @since 1.0, 2026-07-15 17:27:52
+ * @since 1.0, 2026-11-20 11:58:16
  */
 class AlipayTradePriceQueryRequest
 {

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.ins.scene.ecommerce.claim.apply request
  *
  * @author auto create
- * @since 1.0, 2025-06-04 10:02:28
+ * @since 1.0, 2026-11-06 16:57:59
  */
 class AlipayInsSceneEcommerceClaimApplyRequest
 {

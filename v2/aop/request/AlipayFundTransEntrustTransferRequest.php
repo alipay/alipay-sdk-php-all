@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.fund.trans.entrust.transfer request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 17:32:00
+ * @since 1.0, 2026-11-23 14:17:57
  */
 class AlipayFundTransEntrustTransferRequest
 {

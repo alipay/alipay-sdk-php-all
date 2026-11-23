@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.data.dataservice.ad.reportdata.query request
  *
  * @author auto create
- * @since 1.0, 2026-09-22 16:20:40
+ * @since 1.0, 2026-10-22 17:13:00
  */
 class AlipayDataDataserviceAdReportdataQueryRequest
 {

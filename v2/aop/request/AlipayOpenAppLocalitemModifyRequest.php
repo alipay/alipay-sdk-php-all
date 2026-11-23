@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.app.localitem.modify request
  *
  * @author auto create
- * @since 1.0, 2026-04-28 15:15:30
+ * @since 1.0, 2026-10-23 11:12:57
  */
 class AlipayOpenAppLocalitemModifyRequest
 {

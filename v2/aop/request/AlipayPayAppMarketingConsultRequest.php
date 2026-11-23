@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.pay.app.marketing.consult request
  *
  * @author auto create
- * @since 1.0, 2026-07-14 11:02:55
+ * @since 1.0, 2026-11-20 14:07:55
  */
 class AlipayPayAppMarketingConsultRequest
 {

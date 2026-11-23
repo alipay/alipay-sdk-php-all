@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.pcredit.huabei.pcreditbenefit.huabeijin.refund request
  *
  * @author auto create
- * @since 1.0, 2026-10-09 17:06:26
+ * @since 1.0, 2026-11-03 09:43:00
  */
 class AlipayPcreditHuabeiPcreditbenefitHuabeijinRefundRequest
 {

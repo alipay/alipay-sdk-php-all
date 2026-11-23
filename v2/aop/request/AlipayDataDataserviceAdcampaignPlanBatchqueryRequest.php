@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.data.dataservice.adcampaign.plan.batchquery request
  *
  * @author auto create
- * @since 1.0, 2026-07-29 11:37:52
+ * @since 1.0, 2026-11-13 10:58:03
  */
 class AlipayDataDataserviceAdcampaignPlanBatchqueryRequest
 {

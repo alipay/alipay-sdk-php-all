@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.mini.order.delivery.send request
  *
  * @author auto create
- * @since 1.0, 2026-08-21 14:08:04
+ * @since 1.0, 2026-11-16 21:08:01
  */
 class AlipayOpenMiniOrderDeliverySendRequest
 {

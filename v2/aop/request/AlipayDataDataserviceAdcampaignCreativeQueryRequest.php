@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.data.dataservice.adcampaign.creative.query request
  *
  * @author auto create
- * @since 1.0, 2026-07-24 16:07:49
+ * @since 1.0, 2026-10-26 19:57:57
  */
 class AlipayDataDataserviceAdcampaignCreativeQueryRequest
 {

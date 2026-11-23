@@ -3,7 +3,7 @@
  * ALIPAY API: aft.aifin.fireeye.ocr.image.query request
  *
  * @author auto create
- * @since 1.0, 2024-07-04 16:54:57
+ * @since 1.0, 2026-11-01 00:07:59
  */
 class AftAifinFireeyeOcrImageQueryRequest
 {

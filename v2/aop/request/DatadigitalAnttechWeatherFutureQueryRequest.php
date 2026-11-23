@@ -3,7 +3,7 @@
  * ALIPAY API: datadigital.anttech.weather.future.query request
  *
  * @author auto create
- * @since 1.0, 2026-10-10 11:12:41
+ * @since 1.0, 2026-10-31 20:17:58
  */
 class DatadigitalAnttechWeatherFutureQueryRequest
 {

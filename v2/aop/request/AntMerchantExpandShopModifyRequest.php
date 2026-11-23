@@ -3,7 +3,7 @@
  * ALIPAY API: ant.merchant.expand.shop.modify request
  *
  * @author auto create
- * @since 1.0, 2026-07-23 14:02:55
+ * @since 1.0, 2026-10-26 23:12:56
  */
 class AntMerchantExpandShopModifyRequest
 {

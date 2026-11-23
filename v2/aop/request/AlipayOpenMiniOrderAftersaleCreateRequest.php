@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.open.mini.order.aftersale.create request
  *
  * @author auto create
- * @since 1.0, 2026-08-14 13:42:47
+ * @since 1.0, 2026-11-02 19:27:59
  */
 class AlipayOpenMiniOrderAftersaleCreateRequest
 {

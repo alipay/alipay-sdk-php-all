@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.rent.order.bill.query request
  *
  * @author auto create
- * @since 1.0, 2026-06-17 17:17:57
+ * @since 1.0, 2026-11-12 19:08:01
  */
 class AlipayCommerceRentOrderBillQueryRequest
 {

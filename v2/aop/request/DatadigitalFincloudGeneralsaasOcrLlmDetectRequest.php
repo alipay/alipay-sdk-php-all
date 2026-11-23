@@ -3,14 +3,24 @@
  * ALIPAY API: datadigital.fincloud.generalsaas.ocr.llm.detect request
  *
  * @author auto create
- * @since 1.0, 2026-10-09 21:17:38
+ * @since 1.0, 2026-10-14 17:27:57
  */
 class DatadigitalFincloudGeneralsaasOcrLlmDetectRequest
 {
 	/** 
+	 * 指定需要提取的字段名称，类型为字符串数组，字段名可自定义，与 ocr_type 互不约束。传入非空数组时按指定字段结构化抽取；不传或传空数组时，按材料类型默认字段或通用模式抽取。
+	 **/
+	private $extractFields;
+	
+	/** 
 	 * 二进制流图片，大小限制1M
 	 **/
 	private $fileContent;
+	
+	/** 
+	 * 待识别图片的材料类型。传入枚举编码时按对应材料默认字段抽取；不传或传 OTHER 时使用通用识别模式。可通过 extract_fields 指定需要提取的字段。
+	 **/
+	private $ocrType;
 	
 	/** 
 	 * 客户业务单据号，请保证幂等性。
@@ -32,6 +42,17 @@ class DatadigitalFincloudGeneralsaasOcrLlmDetectRequest
     private $needEncrypt=false;
 
 	
+	public function setExtractFields($extractFields)
+	{
+		$this->extractFields = $extractFields;
+		$this->apiParas["extract_fields"] = $extractFields;
+	}
+
+	public function getExtractFields()
+	{
+		return $this->extractFields;
+	}
+
 	public function setFileContent($fileContent)
 	{
 		$this->fileContent = $fileContent;
@@ -41,6 +62,17 @@ class DatadigitalFincloudGeneralsaasOcrLlmDetectRequest
 	public function getFileContent()
 	{
 		return $this->fileContent;
+	}
+
+	public function setOcrType($ocrType)
+	{
+		$this->ocrType = $ocrType;
+		$this->apiParas["ocr_type"] = $ocrType;
+	}
+
+	public function getOcrType()
+	{
+		return $this->ocrType;
 	}
 
 	public function setOuterOrderNo($outerOrderNo)

@@ -3,7 +3,7 @@
  * ALIPAY API: alipay.commerce.medical.fulfillment.report.upload request
  *
  * @author auto create
- * @since 1.0, 2026-07-09 10:22:57
+ * @since 1.0, 2026-11-18 18:38:00
  */
 class AlipayCommerceMedicalFulfillmentReportUploadRequest
 {
